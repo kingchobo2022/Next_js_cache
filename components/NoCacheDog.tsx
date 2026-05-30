@@ -11,7 +11,7 @@ export default async function NoCacheDog() {
                 매번 새로 API를 호출합니다. <br />
                 새로 고침하면 <strong>다른 강아지</strong>가 나옵니다!
             </p>
-            <Image src={data.message} alt="cached dog" width={320} height={240} style={{ borderRadius: "8px", objectFit: "cover" }} />
+            <Image src={data.message} alt="cached dog" loading="eager" width={320} height={240} style={{ borderRadius: "8px", objectFit: "cover" }} />
             <p style={{ fontSize: "12px", color: "#666", wordBreak: "break-all" }}>
                 {data.message}
             </p>
